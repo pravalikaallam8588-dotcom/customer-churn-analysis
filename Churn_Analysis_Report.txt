@@ -1,0 +1,9 @@
+Customer Churn Analysis Report
+
+Insight 1: Monthly contract customers have higher churn rate.
+Insight 2: New customers (low tenure) leave the platform quickly.
+Insight 3: Yearly contract customers are more stable and stay longer.
+Insight 4: Long-term customers show very low churn.
+Recommendation 1: Give discounts to convert monthly users into yearly plans.
+Recommendation 2: Improve onboarding for new customers.
+Recommendation 3: Offer loyalty rewards for long-term customers.
